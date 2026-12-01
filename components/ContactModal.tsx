@@ -158,7 +158,7 @@ export default function ContactModal({ triggerClassName }: { triggerClassName: s
                 </label>
 
                 <label className={styles.field}>
-                  Téléphone
+                  Téléphone - Phone
                   <input type="tel" name="phone" />
                 </label>
 
