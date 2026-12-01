@@ -180,7 +180,7 @@ export default function ContactModal({ triggerClassName }: { triggerClassName: s
                 {status === 'error' && <p className={styles.errorMsg}>{errorText}</p>}
 
                 <button type="submit" className={styles.submit} disabled={status === 'sending'}>
-                  {status === 'sending' ? 'Envoi…' : 'Envoyer'}
+                  {status === 'sending' ? 'Envoi…' : 'Envoyer - Send'}
                 </button>
 
                 {/* Mention obligatoire : le badge visuel de Google est masqué (globals.css) */}
