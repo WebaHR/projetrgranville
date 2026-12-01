@@ -165,7 +165,7 @@ export default function ContactModal({ triggerClassName }: { triggerClassName: s
                 <fieldset className={styles.checkboxes}>
                   <legend>Je souhaite :</legend>
                   <label className={styles.checkboxLabel}>
-                    <input type="checkbox" name="wantsVideo" /> Voir la vidéo
+                    <input type="checkbox" name="wantsVideo" /> Voir la vidéo - Watch the video
                   </label>
                   <label className={styles.checkboxLabel}>
                     <input type="checkbox" name="wantsBrochure" /> Lire la brochure
