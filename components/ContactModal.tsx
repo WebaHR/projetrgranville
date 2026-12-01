@@ -143,11 +143,11 @@ export default function ContactModal({ triggerClassName }: { triggerClassName: s
 
                 <div className={styles.row}>
                   <label className={styles.field}>
-                    Prénom *
+                    Prénom - First Name *
                     <input ref={firstInputRef} type="text" name="firstName" required />
                   </label>
                   <label className={styles.field}>
-                    Nom *
+                    Nom - Last name*
                     <input type="text" name="lastName" required />
                   </label>
                 </div>
